@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.png" width="100%" alt="Happy Palm Stays on Florida's Space and Treasure Coasts and Sunny Orange Stays on Florida's Gulf Coast: two Florida coasts, one sunny family of vacation rentals">
+  <img src="assets/hero-hps-first.png" width="100%" alt="Happy Palm Stays on Florida's Space and Treasure Coasts and Sunny Orange Stays on Florida's Gulf Coast: two Florida coasts, one sunny family of vacation rentals">
 </p>
 
 <h3 align="center">Welcome! 🌴☀️</h3>
